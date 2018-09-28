@@ -1,2 +1,6 @@
-En la siguiente sección se dará una breve descripción de los algoritmos utilizados para realizar el proyecto **MPointer**.
-**MPointer** consiste en generar una biblioteca que encapsule punteros, es por esto que la implementación de algoritmos al llevar a cabo el desarrollo fue mínimo.  
+En la siguiente sección se dará una breve descripción de los algoritmos utilizados para realizar el proyecto **MPointer**. Como se menciona en la sección que describe el problema, el objetivo de **MPointer** se basa en generar una biblioteca que encapsule punteros, por lo tanto para realizar dicha biblioteca, se utiliza la 
+sobrecarga de operadores; de esta manera lograr el encapsulamiento de los mismos.
+  Para probar la implementación que se generó para los punteros; es decir la sobrecarga de operadores así como las diversas funciones que se debían generar, se realizan algoritmos de ordenamiento como lo son QuickSort, BubbleSort y InsertionSort. Estos algoritmos como bien los describe su clasificación, se encargan de tomar una estructura de un tipo dado y ordenarlo de manera ascendente o descendente. Debido a diversos factores, esa sección de código no se logra implementar de manera efectiva ni eficaz. 
+Sin embargo, el objetivo que se tiene para dichos algoritmos es probar el funcionamiento de la biblioteca **MPointer**, que si bien no posee algún algoritmo posee estructuras de datos para almacenar u organizar. Estas estructuras se explicarán en la sección de **descripción de las estructuras de datos desarrolladas**.
+  
+
