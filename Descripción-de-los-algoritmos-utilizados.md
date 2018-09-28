@@ -1,3 +1,2 @@
-# Antes de iniciar esta sección
-En esta sección se encontrará la descripción de los algoritmos que se implementaron para realizar el proyecto de **MPointer**. Se describirá en cada uno de ellos el por qué de la elección de estos y cómo se implementaron.
-
+En la siguiente sección se dará una breve descripción de los algoritmos utilizados para realizar el proyecto **MPointer**.
+**MPointer** consiste en generar una biblioteca que encapsule punteros, es por esto que la implementación de algoritmos al llevar a cabo el desarrollo fue mínimo.  
