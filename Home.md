@@ -5,3 +5,16 @@ Mpointer es un proyecto para el curso de **Algoritmos y Estructuras de Datos 2**
 En está Wiki se encuentra toda la documentación requerida en las especificaciones del proyecto.
 
 [Descripción del Problema](https://github.com/d4n11083/MPointer/wiki/Descripción-del-Problema)
+
+[Planificación y Administración](https://github.com/d4n11083/MPointer/wiki/Planificación-y-Administración-del-Proyecto)
+
+[Diagrama de Clases](https://github.com/d4n11083/MPointer/wiki/Diagrama-de-Clases)
+
+[Descripción de las estructuras de datos desarrolladas](https://github.com/d4n11083/MPointer/wiki/Descripción-de-las-estructuras-de-datos-utilizadas)
+
+[Descripción de los algoritmos utilizados](https://github.com/d4n11083/MPointer/wiki/Descripción-de-los-algoritmos-utilizados)
+
+[Problemas encontrados]()
+
+
+
